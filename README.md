@@ -4,7 +4,7 @@ Mesleki gelişim programında uygulamalı olarak öğrenilen **geleneksel** (ebr
 
 > Web Geliştirme; JavaScript Proje Yönergesi kapsamında, TODO App mantığı temel alınarak geliştirilmiştir.
 
-**Canlı demo:** `<NETLIFY_LINKI>` &nbsp;·&nbsp; **GitHub:** `https://github.com/galibeyilmaz/atolye-envanteri.git`
+**Canlı demo:** `https://atolye-envaterinetlifyapp.netlify.app/` &nbsp;·&nbsp; **GitHub:** `https://github.com/galibeyilmaz/atolye-envanteri.git`
 
 ![Ana sayfa](docs/screenshots/01-ana-sayfa.png)
 
