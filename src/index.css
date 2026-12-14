@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #1e3a5f;
+  --color-ink-dark: #142a45;
+  --color-saffron: #e8a33d;
+  --color-terra: #c2553a;
+  --color-paper: #faf6ef;
+  --color-sand: #efe6d6;
+  --font-display: 'Georgia', 'Times New Roman', serif;
+}
+
+body {
+  @apply bg-paper text-slate-800 antialiased;
+  /* Çini motifinden esinlenen hafif arka plan deseni */
+  background-image: radial-gradient(circle at 1px 1px, rgb(30 58 95 / 0.07) 1px, transparent 0);
+  background-size: 22px 22px;
+}
